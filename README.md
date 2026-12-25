@@ -1,16 +1,17 @@
-## Hi there 👋
+# Lazare Herzi
 
-<!--
-**CompilingCaffeine/CompilingCaffeine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I explore distributed systems and how LLMs can expand access to education. My projects span infrastructure, AI routing, practical tools, and games.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Cloud Infrastructure Drift Detective](https://github.com/CompilingCaffeine/GitLab-Cloud-Infrastructure-Drift-Detective-Hackathon-Project)** — Detects infrastructure drift and prepares merge requests for human approval. Built on GitLab Duo.
+
+**[RouteWise](https://github.com/CompilingCaffeine/RouteWise)** — Benchmarks language models and routes requests with cost, accuracy, and latency in mind. Built with Python.
+
+**[Small Claims Copilot](https://github.com/CompilingCaffeine/Small-Claims-Copilot)** — Organizes California small-claims documents into a packet, distinguishing document-backed facts from a user's account. Built with TypeScript.
+
+**[Robo Rush](https://github.com/CompilingCaffeine/RoboRush)** — A 2D top-down roguelite shooter built with Godot 4 and GDScript.
+
+## Elsewhere
+
+[Website](https://lazare.herzi.ai) · [LinkedIn](https://www.linkedin.com/in/lazareherzi)
