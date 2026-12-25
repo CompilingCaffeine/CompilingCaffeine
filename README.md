@@ -8,7 +8,7 @@ I explore distributed systems and how LLMs can expand access to education. My pr
 
 **[RouteWise](https://github.com/CompilingCaffeine/RouteWise)** — Benchmarks language models and routes requests with cost, accuracy, and latency in mind. Built with Python.
 
-**[Small Claims Copilot](https://github.com/CompilingCaffeine/Small-Claims-Copilot)** — Organizes California small-claims documents into a packet, distinguishing document-backed facts from a user's account. Built with TypeScript.
+**[Small Claims Copilot](https://github.com/CompilingCaffeine/Small-Claims-Copilot)** — Organizes California small-claims documents into a packet, distinguishing document-backed statements from user-provided claims.  Built with TypeScript.
 
 **[Robo Rush](https://github.com/CompilingCaffeine/RoboRush)** — A 2D top-down roguelite shooter built with Godot 4 and GDScript.
 
